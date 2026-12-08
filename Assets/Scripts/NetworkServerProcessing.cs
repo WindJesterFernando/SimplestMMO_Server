@@ -76,34 +76,8 @@ static public class NetworkServerProcessing
             {
                 SendMessageToClient(ServerToClientSignals.AccountLoginFailedDueToNotFindingName.ToString(), clientConnectionID, TransportPipeline.ReliableAndInOrder);
             }
-
-            // public const int AccountLoginSuccess = 3;
-            // public const int AccountLoginFailedDueToNotFindingName = 4;
-            // public const int AccountLoginFailedDueToIncorrectPassword = 5;
-
-            // if (nameMatchIsFound && passwordMatches)
-            // {
-            //     SendMessageToClient(ServerToClientSignals.AccountLoginSuccess.ToString(), clientConnectionID, TransportPipeline.ReliableAndInOrder);
-            // }
-            // else if(!passwordMatches)
-            // {
-
-            // }
-            // else if(!passwordMatches)
-            // {
-            //     PlayerAccount newPlayerAccount = new PlayerAccount(name, pass);
-            //     playerAccounts.AddLast(newPlayerAccount);
-            //     SavePlayerAccounts();
-            //     SendMessageToClient(ServerToClientSignals.AccountCreationSuccess.ToString(), clientConnectionID, TransportPipeline.ReliableAndInOrder);
-            // }
-
         }
-        // else if (signifier == ClientToServerSignifiers.asd)
-        // {
 
-        // }
-
-        //gameLogic.DoSomething();
     }
     static public void SendMessageToClient(string msg, int clientConnectionID, TransportPipeline pipeline)
     {
